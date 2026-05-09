@@ -1,0 +1,7 @@
+.env
+ai_env/
+venv/
+__pycache__/
+models/
+*.pt
+*.dll
